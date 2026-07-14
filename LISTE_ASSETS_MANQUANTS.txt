@@ -1,0 +1,155 @@
+═══════════════════════════════════════════════════════════════════
+📦 LISTE COMPLÈTE DES ASSETS MANQUANTS - BIRD FLAME v3.0
+═══════════════════════════════════════════════════════════════════
+
+🔴 CRITIQUES (Obligatoires pour soumission stores)
+═══════════════════════════════════════════════════════════════════
+
+GOOGLE PLAY STORE
+───────────────────────────────────────────────────────────────────
+1. Icon Application
+   • Nom : icon_play_store.png
+   • Taille : 512x512 px (minimum) ou 1024x1024 px (recommandé)
+   • Format : PNG (sans transparence)
+   • État : ❌ MANQUANT
+
+2. Feature Graphic
+   • Nom : feature_graphic.png
+   • Taille : 1024x500 px (EXACT)
+   • Format : PNG ou JPG
+   • État : ❌ MANQUANT
+
+3. Screenshots Phone
+   • Nom : screenshot_phone_1.png, screenshot_phone_2.png, etc.
+   • Taille : Minimum 320px, Maximum 3840px
+   • Format : PNG ou JPG
+   • Quantité : 2-8 images (minimum 2)
+   • Recommandé : 1080x1920 px (9:16 portrait)
+   • État : ❌ MANQUANT (toutes)
+
+APPLE APP STORE
+───────────────────────────────────────────────────────────────────
+1. App Icon
+   • Nom : AppIcon-1024.png
+   • Taille : 1024x1024 px (EXACT)
+   • Format : PNG (sans transparence)
+   • État : ❌ MANQUANT
+
+2. Screenshots iPhone 6.7" (14 Pro Max / 15 Pro Max)
+   • Nom : screenshot_iphone_67_1.png, etc.
+   • Taille : 1290x2796 px (EXACT)
+   • Format : PNG ou JPG
+   • Quantité : 3-10 images (minimum 3)
+   • État : ❌ MANQUANT (toutes)
+
+3. Screenshots iPhone 5.5" (8 Plus / SE)
+   • Nom : screenshot_iphone_55_1.png, etc.
+   • Taille : 1242x2208 px (EXACT)
+   • Format : PNG ou JPG
+   • Quantité : 3-10 images (minimum 3)
+   • État : ❌ MANQUANT (toutes)
+
+═══════════════════════════════════════════════════════════════════
+
+🟡 IMPORTANTES (Recommandées pour meilleure visibilité)
+═══════════════════════════════════════════════════════════════════
+
+GOOGLE PLAY STORE
+───────────────────────────────────────────────────────────────────
+4. Screenshots Tablet
+   • Nom : screenshot_tablet_1.png, etc.
+   • Taille : Minimum 320px, Maximum 3840px
+   • Format : PNG ou JPG
+   • Quantité : 2-8 images
+   • Recommandé : 2048x1536 px (4:3)
+   • État : ❌ MANQUANT
+
+APPLE APP STORE
+───────────────────────────────────────────────────────────────────
+4. Icon 512x512 (iOS)
+   • Nom : AppIcon-512.png
+   • Taille : 512x512 px
+   • Format : PNG
+   • État : ❌ MANQUANT
+
+5. Screenshots iPad Pro 12.9"
+   • Nom : screenshot_ipad_129_1.png, etc.
+   • Taille : 2048x2732 px (EXACT)
+   • Format : PNG ou JPG
+   • Quantité : 3-10 images
+   • État : ❌ MANQUANT (toutes)
+
+6. Icon 256x256 (iOS)
+   • Nom : AppIcon-256.png
+   • Taille : 256x256 px
+   • Format : PNG
+   • État : ❌ MANQUANT
+
+═══════════════════════════════════════════════════════════════════
+
+🟢 OPTIONNELS (Post-launch pour optimisation)
+═══════════════════════════════════════════════════════════════════
+
+APPLE APP STORE
+───────────────────────────────────────────────────────────────────
+7. App Preview Video iPhone 6.7"
+   • Nom : preview_iphone_67.mp4
+   • Durée : 15-30 secondes
+   • Format : MP4 ou MOV
+   • Résolution : 1290x2796 px
+   • État : ❌ MANQUANT
+
+8. App Preview Video iPad 12.9"
+   • Nom : preview_ipad_129.mp4
+   • Durée : 15-30 secondes
+   • Format : MP4 ou MOV
+   • Résolution : 2048x2732 px
+   • État : ❌ MANQUANT
+
+9. Icons autres tailles iOS
+   • AppIcon-128.png (128x128)
+   • AppIcon-64.png (64x64)
+   • AppIcon-32.png (32x32)
+   • AppIcon-16.png (16x16)
+   • État : ❌ MANQUANT (toutes)
+
+═══════════════════════════════════════════════════════════════════
+
+📊 RÉCAPITULATIF
+═══════════════════════════════════════════════════════════════════
+
+CRITIQUES :
+   • Google Play : 4 assets (1 icon, 1 feature, 2+ screenshots)
+   • App Store : 7 assets (1 icon, 6+ screenshots)
+   • TOTAL : 11+ assets critiques
+
+IMPORTANTES :
+   • Google Play : 2-8 screenshots tablet
+   • App Store : 3+ screenshots iPad + 2 icons
+   • TOTAL : 5+ assets importantes
+
+OPTIONNELS :
+   • 2 videos preview + 4 icons
+   • TOTAL : 6 assets optionnels
+
+═══════════════════════════════════════════════════════════════════
+
+✅ ASSETS EXISTANTS À UTILISER
+═══════════════════════════════════════════════════════════════════
+
+• icone-b-flame.jpg : Base pour créer icon 1024x1024
+• Sprites game : Pour screenshots (bird, pipes, backgrounds)
+• Images existantes : 46 fichiers PNG disponibles
+
+═══════════════════════════════════════════════════════════════════
+
+📝 NOTES
+═══════════════════════════════════════════════════════════════════
+
+• Toutes les tailles sont OBLIGATOIRES (surtout pour App Store)
+• Format PNG recommandé (meilleure qualité)
+• Optimiser images (TinyPNG, ImageOptim) avant upload
+• Tester visuels sur petits écrans (lisibilité)
+• Consulter ASSETS_MANQUANTS.md pour détails techniques
+
+═══════════════════════════════════════════════════════════════════
