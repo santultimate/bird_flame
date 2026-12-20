@@ -129,7 +129,7 @@ class WelcomeDialog extends StatelessWidget {
         style: TextStyle(color: Colors.white, fontFamily: 'Game'),
       ),
       content: const Text(
-        'Évite les tuyaux, vise les Perfect, et méfie-toi du vent.\n\n'
+        'Évite les piliers, vise les Perfect, et méfie-toi du vent.\n\n'
         'Bonne chance !',
         style: TextStyle(color: Colors.white70, fontFamily: 'Game'),
       ),

@@ -2,14 +2,14 @@
     <!-- Permission pour la vibration -->
     <uses-permission android:name="android.permission.VIBRATE" />
     <application
-        android:label="bird_flame"
+        android:label="Bird Flame"
         android:name="${applicationName}"
         android:icon="@mipmap/launcher_icon">
         
         <!-- Configuration AdMob -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713"/>
+            android:value="ca-app-pub-7487587531173203~9417671382"/>
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -37,4 +37,11 @@
             android:name="flutterEmbedding"
             android:value="2" />
     </application>
+    <!-- Lets url_launcher open the privacy policy in a browser (Android 11+). -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+    </queries>
 </manifest>

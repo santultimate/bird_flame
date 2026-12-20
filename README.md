@@ -1,14 +1,14 @@
-# Flappy Bird - Flutter Game
+# Bird Flame - Flutter Game
 
-Un jeu Flappy Bird créé avec Flutter et Flame Engine.
+Bird Flame : un jeu d'arcade original créé avec Flutter et Flame Engine.
 
 ## Description
 
-Ce projet est une implémentation du jeu classique Flappy Bird utilisant Flutter et le moteur de jeu Flame. Le joueur contrôle un oiseau qui doit naviguer à travers des tuyaux en tapant sur l'écran pour faire voler l'oiseau.
+Ce projet est un jeu d'arcade original (un oiseau de feu entre des piliers) utilisant Flutter et le moteur de jeu Flame. Le joueur contrôle un oiseau qui doit naviguer à travers des tuyaux en tapant sur l'écran pour faire voler l'oiseau.
 
 ## Fonctionnalités
 
-- 🎮 Gameplay classique de Flappy Bird
+- 🎮 Gameplay arcade « une touche pour voler »
 - 🎵 Effets sonores (vol, collision, points)
 - 🎨 Interface utilisateur moderne
 - 📱 Compatible mobile et desktop
@@ -59,7 +59,7 @@ lib/
 
 **Développeur :** Yacouba SANTARA
 
-Ce projet est basé sur le jeu original Flappy Bird et utilise le moteur de jeu Flame pour Flutter.
+Graphismes et sons originaux, générés par les scripts de `tools/art/`. Moteur : Flame pour Flutter.
 
 ## Contact
 

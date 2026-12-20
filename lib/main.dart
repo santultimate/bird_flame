@@ -8,12 +8,14 @@ import 'package:bird_flame/services/premium_service.dart';
 import 'package:bird_flame/services/retention_manager.dart';
 import 'package:bird_flame/services/theme_assets_manager.dart';
 import 'package:flutter/material.dart';
-import 'package:google_mobile_ads/google_mobile_ads.dart';
+import 'package:flutter/services.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  await MobileAds.instance.initialize();
+  // Edge-to-edge (défaut Android 15+) — compatibilité rétro avec SystemUiMode
+  SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
+
   await ThemeAssetsManager.initialize();
   await RetentionManager.initialize();
   await PowerUpManager.initialize();

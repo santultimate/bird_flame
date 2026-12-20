@@ -1,3 +1,4 @@
+import 'package:url_launcher/url_launcher.dart';
 import 'package:flutter/material.dart';
 import 'package:bird_flame/game/audio_manager.dart';
 import 'package:bird_flame/game/player_data.dart';
@@ -233,8 +234,17 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         'Politique de Confidentialité',
                         'Lire la politique de confidentialité',
                         Icons.privacy_tip, () {
-                      // TODO: Ouvrir la politique de confidentialité
+                      launchUrl(
+                        Uri.parse(
+                            'https://santultimate.github.io/bird-flame-privacy/'),
+                        mode: LaunchMode.externalApplication,
+                      );
                     }),
+                    _buildActionTile(
+                        'Choix publicitaires',
+                        'Modifier votre consentement (RGPD)',
+                        Icons.ads_click,
+                        AdManager.showPrivacyOptions),
                     _buildActionTile(
                         'Conditions d\'Utilisation',
                         'Lire les conditions d\'utilisation',
