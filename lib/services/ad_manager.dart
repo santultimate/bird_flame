@@ -2,6 +2,7 @@ import 'package:bird_flame/config/ad_units.dart';
 import 'package:bird_flame/config/economy.dart';
 import 'package:bird_flame/services/premium_service.dart';
 import 'package:bird_flame/services/retention_manager.dart';
+import 'package:flutter/foundation.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 class AdManager {
@@ -20,9 +21,46 @@ class AdManager {
     return bonuses['adFrequency'] as int? ?? Economy.interstitialMinGames;
   }
 
-  static Future<void> initialize() async {
-    if (_isInitialized) return;
+  static bool _consentRequested = false;
+  static bool _sdkStarting = false;
 
+  /// True once the SDK is started (after consent when required).
+  static final ValueNotifier<bool> ready = ValueNotifier<bool>(false);
+
+  /// Asks for GDPR consent (UMP, AdMob "European regulations" message),
+  /// then starts the Mobile Ads SDK only if ads may be requested.
+  static Future<void> initialize() async {
+    if (_isInitialized || _consentRequested) return;
+    _consentRequested = true;
+
+    ConsentInformation.instance.requestConsentInfoUpdate(
+      ConsentRequestParameters(),
+      () async {
+        await ConsentForm.loadAndShowConsentFormIfRequired((formError) {
+          if (formError != null) {
+            debugPrint('Consent form error: ${formError.message}');
+          }
+        });
+        await _startSdkIfAllowed();
+      },
+      (error) async {
+        debugPrint('Consent info update failed: ${error.message}');
+        // Keep test ads working in debug even without a UMP setup.
+        await _startSdkIfAllowed(allowWithoutConsent: !kReleaseMode);
+      },
+    );
+    // Consent given in a previous session lets ads start right away.
+    await _startSdkIfAllowed();
+  }
+
+  static Future<void> _startSdkIfAllowed({
+    bool allowWithoutConsent = false,
+  }) async {
+    if (_isInitialized || _sdkStarting) return;
+    final canRequest = await ConsentInformation.instance.canRequestAds();
+    if (!canRequest && !allowWithoutConsent) return;
+
+    _sdkStarting = true;
     try {
       await MobileAds.instance.initialize();
       _isInitialized = true;
@@ -32,9 +70,27 @@ class AdManager {
         _loadInterstitialAd();
         _loadRewardedAd();
       }
+      ready.value = true;
     } catch (e) {
-      print('Erreur lors de l\'initialisation d\'AdManager: $e');
+      debugPrint('Erreur lors de l\'initialisation d\'AdManager: $e');
+    } finally {
+      _sdkStarting = false;
     }
+  }
+
+  /// Whether the user must be offered a way to change their consent.
+  static Future<bool> isPrivacyOptionsRequired() async =>
+      await ConsentInformation.instance
+          .getPrivacyOptionsRequirementStatus() ==
+      PrivacyOptionsRequirementStatus.required;
+
+  /// Shows the consent form again (settings > privacy).
+  static Future<void> showPrivacyOptions() async {
+    await ConsentForm.showPrivacyOptionsForm((formError) {
+      if (formError != null) {
+        debugPrint('Privacy options error: ${formError.message}');
+      }
+    });
   }
 
   static void setAdsEnabled(bool enabled) {

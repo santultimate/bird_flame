@@ -9,7 +9,7 @@
 
 ### Titre
 ```
-Bird Flame - Flappy Bird Arcade
+Bird Flame: Envol de Feu
 ```
 *Maximum : 30 caractères*
 
@@ -21,9 +21,9 @@ Défis addictifs et power-ups
 
 ### Description Complète
 ```
-🎮 Bird Flame - L'Expérience Flappy Bird Moderne !
+🔥 Bird Flame - L'oiseau de feu qui défie les volcans !
 
-Vivez une aventure arcade addictive avec Bird Flame, une réinterprétation moderne du classique Flappy Bird ! Naviguez à travers des obstacles, défiez vos limites et devenez le maître du ciel.
+Vivez une aventure arcade addictive avec Bird Flame, un petit oiseau de feu à guider entre des piliers de lave ! Naviguez à travers des obstacles, défiez vos limites et devenez le maître du ciel.
 
 🚀 FONCTIONNALITÉS PRINCIPALES
 
@@ -79,7 +79,7 @@ Rejoignez la communauté Bird Flame et devenez un as du ciel ! 🌟
 
 ### Mots-clés
 ```
-flappy,bird,arcade,casual,game,addictive,retro,pixel,challenge,fun,simple,quick,time,killer,free,indie
+bird,flame,arcade,casual,game,addictive,retro,pixel,challenge,fun,simple,quick,time,killer,free,indie
 ```
 *Maximum : 100 caractères, séparés par virgules*
 
@@ -96,7 +96,7 @@ flappy,bird,arcade,casual,game,addictive,retro,pixel,challenge,fun,simple,quick,
 
 ### Titre
 ```
-Bird Flame - Flappy Bird Arcade
+Bird Flame : Envol de Feu
 ```
 *Maximum : 50 caractères*
 
@@ -107,9 +107,9 @@ Jeu arcade addictif avec power-ups et 13 thèmes !
 
 ### Description Complète
 ```
-🎮 Bird Flame - L'Expérience Flappy Bird Moderne !
+🔥 Bird Flame - L'oiseau de feu qui défie les volcans !
 
-Plongez dans une aventure arcade captivante avec Bird Flame, une réinterprétation moderne et améliorée du classique Flappy Bird. Naviguez à travers des obstacles, maîtrisez les power-ups et défiez vos limites pour devenir le champion du ciel.
+Plongez dans une aventure arcade captivante avec Bird Flame, un petit oiseau de feu à guider entre des piliers de lave, des troncs, des coraux et des colonnes spatiales. Naviguez à travers des obstacles, maîtrisez les power-ups et défiez vos limites pour devenir le champion du ciel.
 
 🚀 FONCTIONNALITÉS PRINCIPALES
 
@@ -167,7 +167,7 @@ Support : [votre-email@exemple.com]
 ```
 
 ### Mots-clés ASO
-- **Principaux** : flappy bird, arcade game, casual game, addictive game
+- **Principaux** : bird game, arcade game, casual game, addictive game
 - **Secondaires** : retro game, pixel art, challenging, fun, quick game, time killer, free game, indie game
 
 ### Catégorie

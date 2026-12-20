@@ -33,6 +33,7 @@ class _MainMenuScreenState extends State<MainMenuScreen> {
   void initState() {
     super.initState();
     _loadBannerAd();
+    AdManager.ready.addListener(_onAdsReady);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) {
         _refreshRewards();
@@ -49,8 +50,12 @@ class _MainMenuScreenState extends State<MainMenuScreen> {
     }
   }
 
+  void _onAdsReady() {
+    if (AdManager.ready.value && _bannerAd == null) _loadBannerAd();
+  }
+
   void _loadBannerAd() {
-    if (AdManager.isEnabled) {
+    if (AdManager.isEnabled && _bannerAd == null) {
       _bannerAd = AdManager.createBannerAd();
       _bannerAd!.load().then((_) {
         if (mounted) {
@@ -62,6 +67,7 @@ class _MainMenuScreenState extends State<MainMenuScreen> {
 
   @override
   void dispose() {
+    AdManager.ready.removeListener(_onAdsReady);
     _bannerAd?.dispose();
     super.dispose();
   }
@@ -124,8 +130,8 @@ class _MainMenuScreenState extends State<MainMenuScreen> {
               Center(
                 child: Image.asset(
                   'assets/images/message2.png',
-                  width: 200,
-                  height: 200,
+                  width: 240,
+                  height: 360,
                 ),
               ),
               const SizedBox(height: 40),

@@ -2,30 +2,31 @@ import 'package:bird_flame/config/economy.dart';
 import 'package:bird_flame/services/retention_manager.dart';
 import 'package:flutter/foundation.dart';
 
-/// Ad unit IDs — test by default, production via `--dart-define`.
+/// Ad unit IDs — Google test units in debug/profile, Bird Flame's real
+/// AdMob units (app ~9417671382) in release builds.
 ///
-/// Example release build:
-/// ```
-/// flutter build apk \
-///   --dart-define=ADMOB_USE_PROD=true \
-///   --dart-define=ADMOB_BANNER_ID=ca-app-pub-xxx/yyy \
-///   --dart-define=ADMOB_INTERSTITIAL_ID=ca-app-pub-xxx/yyy \
-///   --dart-define=ADMOB_REWARDED_ID=ca-app-pub-xxx/yyy
-/// ```
+/// Force test ads in a release build with `--dart-define=ADMOB_USE_PROD=false`.
 class AdUnits {
   AdUnits._();
 
   static const bool useProd = bool.fromEnvironment(
     'ADMOB_USE_PROD',
-    defaultValue: false,
+    defaultValue: kReleaseMode,
   );
 
-  static const String _prodBanner =
-      String.fromEnvironment('ADMOB_BANNER_ID', defaultValue: '');
-  static const String _prodInterstitial =
-      String.fromEnvironment('ADMOB_INTERSTITIAL_ID', defaultValue: '');
-  static const String _prodRewarded =
-      String.fromEnvironment('ADMOB_REWARDED_ID', defaultValue: '');
+  // Bird Flame (Android) — AdMob app ca-app-pub-7487587531173203~9417671382
+  static const String _prodBanner = String.fromEnvironment(
+    'ADMOB_BANNER_ID',
+    defaultValue: 'ca-app-pub-7487587531173203/4185380214', // BF_Banner
+  );
+  static const String _prodInterstitial = String.fromEnvironment(
+    'ADMOB_INTERSTITIAL_ID',
+    defaultValue: 'ca-app-pub-7487587531173203/1423485502', // BF_Interstitial
+  );
+  static const String _prodRewarded = String.fromEnvironment(
+    'ADMOB_REWARDED_ID',
+    defaultValue: 'ca-app-pub-7487587531173203/9110403833', // BF_Rewarded
+  );
 
   // Google sample test units
   static const String _testBanner = 'ca-app-pub-3940256099942544/6300978111';
@@ -33,25 +34,29 @@ class AdUnits {
       'ca-app-pub-3940256099942544/1033173712';
   static const String _testRewarded = 'ca-app-pub-3940256099942544/5224354917';
 
+  /// Real units exist only for Android; iOS keeps Google's test units.
+  static bool get _prod =>
+      useProd && defaultTargetPlatform == TargetPlatform.android;
+
   static bool get isUsingTestIds {
-    if (!useProd) return true;
+    if (!_prod) return true;
     return _prodBanner.isEmpty ||
         _prodInterstitial.isEmpty ||
         _prodRewarded.isEmpty;
   }
 
   static String get banner {
-    if (useProd && _prodBanner.isNotEmpty) return _prodBanner;
+    if (_prod && _prodBanner.isNotEmpty) return _prodBanner;
     return _testBanner;
   }
 
   static String get interstitial {
-    if (useProd && _prodInterstitial.isNotEmpty) return _prodInterstitial;
+    if (_prod && _prodInterstitial.isNotEmpty) return _prodInterstitial;
     return _testInterstitial;
   }
 
   static String get rewarded {
-    if (useProd && _prodRewarded.isNotEmpty) return _prodRewarded;
+    if (_prod && _prodRewarded.isNotEmpty) return _prodRewarded;
     return _testRewarded;
   }
 

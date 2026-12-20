@@ -22,7 +22,7 @@ class ThemeAssetsManager {
       pipeRotated: 'assets/images/pipe_space.png',
       ground: 'assets/images/ground_space.png',
       clouds: 'assets/images/clouds_space.png',
-      description: 'Voyage dans l\'espace avec des tuyaux futuristes',
+      description: 'Voyage dans l\'espace avec des colonnes futuristes',
     ),
     'forest': ThemeAssets(
       name: 'Forêt',

@@ -244,7 +244,7 @@ class ScoringService {
     }
 
     if (averageAccuracy < 0.7) {
-      suggestions.add('Améliorez votre timing pour passer plus de tuyaux');
+      suggestions.add('Améliorez votre timing pour passer plus de piliers');
     }
 
     if (perfectGames == 0 && totalGames > 10) {

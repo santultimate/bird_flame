@@ -296,7 +296,7 @@ class _ModernMainScreenState extends ConsumerState<ModernMainScreen>
 
               // Game Title
               Text(
-                'FLAPPY BIRD',
+                'BIRD FLAME',
                 style: TextStyle(
                   fontSize: 36,
                   fontWeight: FontWeight.bold,

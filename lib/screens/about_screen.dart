@@ -104,7 +104,7 @@ class AboutScreen extends StatelessWidget {
                           ),
                           SizedBox(height: 15),
                           Text(
-                            'Bird Flame est un jeu de plateforme inspiré du célèbre Flappy Bird. Guidez votre oiseau à travers les tuyaux et battez vos records !',
+                            'Bird Flame est un jeu d\'arcade où un petit oiseau de feu se faufile entre des piliers de lave. Guidez-le le plus loin possible et battez vos records !',
                             style: TextStyle(
                               color: Colors.white70,
                               fontSize: 16,
